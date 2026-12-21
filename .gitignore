@@ -1,0 +1,23 @@
+# Build & IDE caches
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+*.pdb
+
+# Secrets & local keys
+*.vtkey
+*.pfx
+*.snk
+.env
+.env.*
+
+# Local governance, workflow state, and private verification evidence
+.workflow/
+evidence/
+validation/
+AGENTS.md
+SOW.md
+migrate.py
