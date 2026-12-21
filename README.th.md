@@ -2,7 +2,9 @@
 
 # darwinZ
 
-โปรแกรมเดสก์ท็อปขนาดเล็กแบบพกพาสำหรับ Windows 10/11 x64 เพื่อตรวจสอบไฟล์ที่ดาวน์โหลด—คำนวณค่าแฮชแบบออฟไลน์ เปรียบเทียบกับค่าอ้างอิงที่เผยแพร่ และเรียกดูรายงาน VirusTotal ที่มีอยู่ได้ตามต้องการ (BYOK)
+สำหรับคนที่ขี้เกียจจะพิมพ์ command line แล้ว 
+Portable สำหรับ Windows 10/11 x64 ,เรียกดูรายงาน VirusTotal (BYOK) 
+,ต้องสมัคร API Key เอง , สมัครได้ที่ https://www.virustotal.com/ (login แล้วเลือกที่ profile)
 
 ![หน้าต่างหลักของ darwinZ](docs/images/darwinz-main.png)
 
