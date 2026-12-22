@@ -8,7 +8,7 @@
 
 darwinZ is a portable Windows desktop utility for offline file hashing and reference verification, with optional, user-initiated VirusTotal report lookup using your own API key.
 
-![darwinZ main application window](docs/images/darwinZ-main.png)
+![darwinZ main application window](docs/images/darwinz-main.png)
 
 *The main window: file queue, computed hashes, reference verification, and optional VirusTotal results.*
 
